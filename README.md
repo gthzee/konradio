@@ -5,6 +5,7 @@
 `2.0 Preview` · `Windows x64 / x86` · [GPL-3.0-only](./LICENSE)
 
 ![könradio’s Discover page in dark mode, showing Radio Browser stations and the country and bitrate filters](./app.png)
+
 ![könradio’s Now playing in dark mode, showing playback, station name and the spectrum and bitrate](./play.png)
 
 ## Get started
